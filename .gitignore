@@ -1,0 +1,12 @@
+# environment
+.env
+.env.*
+# dependencies
+node_modules/
+# build
+dist/
+build/
+# misc
+.DS_Store
+.vercel
+

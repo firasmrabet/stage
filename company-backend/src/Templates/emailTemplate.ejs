@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thank you — BedouiElec</title>
+    <style>
+      body { background: #ffffff; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin:0; padding:20px; color:#333 }
+      .wrapper{ display:flex; justify-content:center }
+      .container{ width:100%; max-width:720px; }
+      .card{ background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 6px 18px rgba(0,0,0,0.06) }
+      .hero{ background: linear-gradient(90deg,#2dd4bf,#3b82f6); color:#fff; text-align:center; padding:34px 20px; font-weight:800; font-size:22px }
+      .hero small{ display:block; font-weight:600; font-size:14px; opacity:0.95; margin-top:6px }
+      .body{ padding:30px; }
+      p.lead{ margin:0 0 18px 0; color:#222 }
+      .message-box{ background:#e6fbf7; border-radius:8px; padding:16px; color:#064e3b; margin:14px 0 }
+      .records{ background:#f3f4f6; border-radius:8px; padding:12px 16px; color:#374151; margin:14px 0 }
+      .records ul{ margin:8px 0 0 18px }
+      .btn-wrap{ text-align:center; margin:18px 0 }
+  .btn{ background:#2563eb; color:#ffffff !important; padding:10px 18px; border-radius:8px; text-decoration:none; display:inline-block }
+      .footer{ padding:18px; text-align:center; font-size:13px; color:#6b7280 }
+      a{ color:#f8f9fa }
+      @media (max-width:640px){ .hero{ font-size:20px } .body{ padding:20px } }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="container">
+        <div class="card">
+          <div class="hero">
+            Thank You, <%= name %>!
+            <small>We've received your message</small>
+          </div>
+          <div class="body">
+            <p class="lead">Dear <%= name %>,</p>
+            <p class="lead">Thank you for contacting BedouiElec Service. We'll respond shortly.</p>
+
+            <div class="message-box">
+              <strong>Your Message:</strong>
+              <div style="margin-top:8px; white-space:pre-wrap"><%= message %></div>
+            </div>
+
+            <div class="records">
+              <strong>For your records:</strong>
+              <ul>
+                <li>Submission Date: <%= new Date().toLocaleDateString('en-GB') %></li>
+                <li>Reference Email: <a href="mailto:<%= sender %>"><%= sender %></a></li>
+              </ul>
+            </div>
+
+            <div class="btn-wrap">
+              <a class="btn" href="mailto:<%= sender %>">Contact Support</a>
+            </div>
+          </div>
+          <div class="footer">
+            &copy; 2025 BedouiElec. All rights reserved.<br>
+            <a href="mailto:mohamed@bedouielec.com">mohamed@bedouielec.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

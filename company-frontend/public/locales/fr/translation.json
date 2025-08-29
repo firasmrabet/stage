@@ -1,0 +1,230 @@
+{
+  "home": "Accueil",
+  "ourWorks": "Nos Travaux",
+  "contactUs": "Contactez-nous",
+  "aboutUs": "À propos de nous",
+  "navigateToPages": "Naviguer vers nos pages",
+  "heroTitle": "Bienvenue à Bedoui Elec",
+  "heroSubtitle": "Depuis 1989, nous fournissons des solutions électriques fiables et sur mesure pour les industries et les entreprises commerciales.",
+  "discoverServicesButton": "Découvrez nos services",
+  "panels": "Armoires électriques",
+  "maintenance": "Services de maintenance",
+  "installations": "Installations électriques industrielles",
+  "lighting": "Éclairage industriel",
+  "searchPlaceholder": "Rechercher...",
+  "offeringsDescription": "Nos offres",
+  "valuesDescription": "Nos valeurs",
+  "noResultsFound": "Aucun résultat trouvé",
+  "companyOverviewTitle": "Présentation de l'entreprise",
+  "companyOverviewDescription": "BEDEOUI ELEC TRANSFORMATEURS, fondée en 1989, est une entreprise spécialisée dans :",
+  "specializedServices": "Services spécialisés :",
+  "servicesList": [
+    "Destruction de transformateurs contenant des PCB",
+    "Modifications tarifaires",
+    "Installation de batteries de condensateurs pour réduire les pénalités liées à l’énergie réactive"
+  ],
+  "otherActivities": "Autres activités :",
+  "otherActivitiesList": [
+    "Conception et fabrication d'armoires électriques de haute qualité",
+    "Offre de services d’assistance, d’exploitation optimale et de maintenance sur site"
+  ],
+  "missionTitle": "Notre Mission",
+  "missionDescription": "Nous nous engageons à offrir des solutions électriques alliant fiabilité, innovation et adaptation aux exigences spécifiques des secteurs industriels et commerciaux. Forts de notre expertise, nous concevons, installons et assurons la maintenance d’infrastructures électriques performantes, garantissant ainsi la sécurité, l’efficacité et la durabilité des installations de nos clients. Nous accordons une importance capitale à l’accompagnement de nos partenaires en leur proposant des solutions personnalisées, conformes aux normes les plus rigoureuses en matière de qualité et de sécurité. Grâce à notre savoir-faire et à l’intégration des technologies les plus avancées, nous optimisons la gestion de l’énergie et garantissons une alimentation électrique stable, efficace et durable.",
+  "feature": "Caractéristique",
+  "description": "Description",
+  "reliability": "Fiabilité",
+  "reliabilityDescription": "Nous offrons des solutions fiables garantissant le bon fonctionnement à long terme des systèmes.",
+  "security": "Sécurité",
+  "securityDescription": "Nous mettons l'accent sur la sécurité de nos installations, en veillant à ce qu'elles respectent les normes de sécurité les plus strictes.",
+  "customization": "Personnalisation",
+  "customizationDescription": "Nous proposons des solutions personnalisées selon les besoins spécifiques de chaque client.",
+  "offeringsTitle": "Ce que nous offrons",
+  "electricPanels": "Armoires électriques",
+  "electricPanelsDescription": "Conception sur mesure pour divers secteurs industriels, incluant l'assemblage, le câblage et l'installation.",
+  "maintenanceServices": "Services de maintenance",
+  "maintenanceServicesDescription": "Maintenance préventive et corrective pour assurer la performance optimale des équipements électriques.",
+  "industrialElectricalInstallations": "Installations électriques industrielles",
+  "industrialElectricalInstallationsDescription": "Réalisation d'installations complètes et personnalisées pour les besoins des industries.",
+  "industrialLighting": "Éclairage industriel",
+  "industrialLightingDescription": "Fourniture et installation de solutions d'éclairage pour améliorer la sécurité et l'efficacité des espaces de travail.",
+  "valuesTitle": "Nos Valeurs",
+  "quality": "Qualité",
+  "qualityDescription": "Engagement à fournir des produits et services conformes aux normes de sécurité.",
+  "innovation": "Innovation",
+  "innovationDescription": "Investissement dans les nouvelles technologies pour rester à la pointe de l'industrie.",
+  "customerSatisfaction": "Satisfaction client",
+  "customerSatisfactionDescription": "Priorité à la satisfaction des clients grâce à un service personnalisé et réactif.",
+  "learnMore": "En savoir plus",
+  "about": {
+    "title": "À propos de nous",
+    "description": "Notre entreprise se spécialise dans la fourniture de services et produits de qualité pour répondre à vos besoins dans le domaine de l'électricité. Nous proposons des solutions innovantes et personnalisées pour assurer l'efficacité et la sécurité des installations électriques.",
+    "history": {
+      "title": "Notre histoire",
+      "description": "Fondée en 1989, notre société a su évoluer en restant fidèle à ses valeurs de qualité, innovation et satisfaction client. Grâce à une équipe compétente et à l'utilisation des dernières technologies, nous continuons d'offrir des solutions fiables à nos clients."
+    },
+    "clients": {
+      "title": "Nos Clients"
+    },
+    "suppliers": {
+      "title": "Nos Fournisseurs"
+    },
+    "horaire": {
+      "title": "Horaire de Travail",
+      "industry": "Industrie",
+      "society": "Société",
+      "mondayToFridayIndustry": "Lundi à Vendredi",
+      "mondayToFridaySociety": "Lundi à Vendredi",
+      "industryHours": "7H30 à 17H",
+      "societyHours": "8H00 à 17H00",
+      "lunchPauseIn": "Pause déjeuner de 13H00 à 14H00",
+      "lunchPauseSoc": "Pause déjeuner de 12H00 à 13H00",
+      "saturdayIndustry": "Samedi",
+      "saturdaySociety": "Samedi",
+      "saturdayIndustryDescription": "Industrie",
+      "saturdaySocietyDescription": "Société",
+      "saturdayIndustryHours": "7H30 à 15H00",
+      "saturdaySocietyHours": "8H00 à 13H00",
+      "timeRemaining": "Temps restant", 
+      "hoursLeft": "heures restantes",
+      "minutesLeft": "minutes restantes",
+      "closedToday": "Fermé aujourd'hui",
+      "time": "Temps",
+      "closed": "Fermé",
+      "lunchTimeSociety":"Pause Déjeuner Société",
+      "lunchTimeIndus":"Pause Déjeuner Industrie",
+      "open": "L'entreprise est ouverte ",
+      "statusBussniss": "Statut de l'entreprise",
+      "currentTime": "Heure actuelle",
+      "currentDate": "Date actuelle",
+      "liveTimeDate": "Heure et date en direct",
+      "RamadanTime": "Horaire de travail pendant le Ramadan",
+      "ComingSoon": "Bientôt",
+      "daysToRamadan": "Jours restants avant le Ramadan.",
+      "openIndustry": "L'entreprise est ouverte pour l'industrie",
+      "openSociety": "L'entreprise est ouverte pour la société"
+    }
+  },
+  "navigation": {
+    "home": "Accueil",
+    "mission": "Mission",
+    "offerings": "Offres",
+    "values": "Valeurs",
+    "contact": "Contactez-nous",
+    "ourWorks": "Nos Réalisations",
+    "about": "À propos de nous"
+  },
+  "works": {
+    "title": "Nos Réalisations",
+    "description": "Explorez les produits, services, et références qui positionnent Bedoui Elec comme leader dans le secteur électrique en Tunisie.",
+    "productsAndServices": {
+      "title": "Produits et Services",
+      "learnMore": "En savoir plus"
+    },
+    "EquipementsAndControle": {
+      "title": "Équipements et Contrôle",
+      "learnMore": "En savoir plus"
+    },
+    "references": {
+      "title": "Références"
+    },
+    "showAll": "Voir tout",
+    "showLess": "Voir moins"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "description": "Nous sommes là pour répondre à toutes vos questions. N'hésitez pas à nous contacter pour toute demande d'information ou de devis. Votre satisfaction est notre priorité.",
+    "commercial": {
+      "title": "Service Commercial",
+      "description": "Contactez notre équipe commerciale pour toute demande relative à nos produits et services."
+    },
+    "technical": {
+      "title": "Service Technique",
+      "description": "Besoin d'assistance technique? Notre équipe est là pour vous aider."
+    },
+    "time":"Horaire de travail",
+    "form": {
+      "name": "Nom",
+      "email": "Email",
+      "message": "Message",
+      "send": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "errors": {
+        "required": "Ce champ est requis",
+        "invalidEmail": "Adresse email invalide"
+      }
+    },
+    "modal": {
+      "commercial": "Contact Commercial",
+      "technical": "Contact Technique"
+    },
+    "location": {
+      "title": "Emplacement",
+      "address": "Rue Ommar el Mokhtar, Tabulbah 5080",
+      "phone": "+216 29 49 37 80",
+      "phone1": "+216 29 79 37 02",
+      "phone2": "+216 29 79 31 96",
+      "email": "mohamed@bedouielec.com",
+      "email1": "etude@bedouielec.com"
+    }
+  },
+  "posteTransformateur": "Poste Transformateur",
+  "posteTransformateurDescription": {
+    "changeKit": "Changement kit joint MT-BT et contours",
+    "transformerTest": "Test Transformateur",
+    "regeneration": "Régénération",
+    "oilAnalysis": "Analyse d'huile",
+    "drying": "Étuvage",
+    "generalMaintenance": "Entretien général poste transformateur"
+  },
+  "batterieCondensateur": "Batterie Condensateur",
+  "batterieCondensateurDescription": "Améliore le facteur de puissance en compensant l’énergie réactive, optimisant ainsi la performance des installations électriques et réduisant les pertes d’énergie.",
+  "companyName": "BEDEOUI ELEC TRANSFORMATEURS",
+  "companyDescription": "Fondée en 1989, BEDEOUI ELEC TRANSFORMATEURS est une entreprise reconnue pour son expertise dans le domaine de l’électricité industrielle. Grâce à notre savoir-faire et à notre engagement envers l’innovation, nous accompagnons nos clients dans l’optimisation de leurs installations électriques, en assurant à la fois performance, sécurité et conformité aux normes en vigueur.",
+  "electricalPanels": {
+    "title": "Conception et fabrication d’armoires électriques",
+    "description": "Nous concevons et fabriquons des armoires électriques sur mesure, adaptées aux besoins spécifiques de nos clients, en garantissant des équipements de haute qualité, robustes et conformes aux réglementations."
+  },
+  "assistanceMaintenance": {
+    "title": "Assistance et maintenance",
+    "description": "Notre équipe d’experts assure un service complet d’assistance technique, d’exploitation optimale et de maintenance préventive et corrective, garantissant ainsi le bon fonctionnement et la longévité des installations électriques."
+  },
+  "pcbTransformers": {
+    "title": "Destruction de transformateurs contenant des PCB",
+    "description": "Nous proposons un service spécialisé dans le traitement et l’élimination des transformateurs contaminés aux PCB, respectant les normes environnementales strictes en vigueur."
+  },
+  "tariffModifications": {
+    "title": "Modifications tarifaires",
+    "description": "Nous accompagnons nos clients dans l’optimisation de leur consommation électrique, en ajustant leurs abonnements et en procédant aux modifications tarifaires nécessaires pour réduire les coûts énergétiques."
+  },
+  "capacitorBanks": {
+    "title": "Installation de batteries de condensateurs",
+    "description": "Nous installons des batteries de condensateurs pour améliorer le facteur de puissance et limiter les pénalités liées à la consommation d’énergie réactive, permettant ainsi une réduction des coûts et une meilleure efficacité énergétique."
+  }, 
+  "equipements": [
+    {
+      "AnalyseurPuissance": "Analyseur De Puissance Et de qualité des réseaux électriques",
+      "AnalyseurPuissanceDesc": "Mesurer et analyser divers paramètres électriques des systèmes de distribution d’énergie. Il joue un rôle essentiel dans la surveillance et l’assurance de l’efficacité, de la stabilité et de la sécurité des réseaux électriques."
+    },
+    {
+      "title": "Testeur de tension",
+      "description": "Tester les tensions dans les circuits électriques. Il fait partie des instruments de sécurité essentiels pour les électriciens et les techniciens de maintenance afin de s'assurer qu'il n'y a pas de courant électrique dans les installations avant de commencer des travaux."
+    },
+    {
+      "title": "Unité De Régénération D'huile De Transformateur",
+      "description": "Est un dispositif utilisé pour traiter et purifier l'huile isolante des transformateurs électriques."
+    }
+  ],
+  
+    "Home - Bedoui Elec": "Accueil - Bedoui Elec",
+    "Welcome to Bedoui Elec, your trusted electrical services provider.": "Bienvenue chez Bedoui Elec, votre fournisseur de services électriques de confiance.",
+    "About Us - Bedoui Elec": "À propos de nous - Bedoui Elec",
+    "Learn about Bedoui Elec’s mission and expertise in electrical services.": "Découvrez la mission et l'expertise de Bedoui Elec dans les services électriques.",
+    "Works - Bedoui Elec": "Réalisations - Bedoui Elec",
+    "Explore our portfolio of electrical projects at Bedoui Elec.": "Explorez notre portfolio de projets électriques chez Bedoui Elec.",
+    "Contact Us - Bedoui Elec": "Contactez-nous - Bedoui Elec",
+    "Get in touch with Bedoui Elec for your electrical needs.": "Contactez Bedoui Elec pour vos besoins électriques.",
+    "404 Not Found - Bedoui Elec": "404 Non Trouvé - Bedoui Elec",
+    "Page not found on Bedoui Elec.": "Page non trouvée sur Bedoui Elec.",
+    "All rights reserved.": "Tous droits réservés."
+  
+}

@@ -1,0 +1,237 @@
+{
+  "home": "Home",
+  "ourWorks": "Our Works",
+  "contactUs": "Contact us",
+  "aboutUs": "About us",
+  "navigateToPages": "Navigate to our pages",
+  "heroTitle": "Welcome to Bedoui Elec",
+  "heroSubtitle": "Since 1989, we provide reliable and tailor-made electrical solutions for industries and commercial enterprises.",
+  "discoverServicesButton": "Discover our services",
+  "panels": "Electrical Cabinets",
+  "maintenance": "Maintenance Services",
+  "installations": "Industrial Electrical Installations",
+  "lighting": "Industrial Lighting",
+  "searchPlaceholder": "Search...",
+  "offeringsDescription": "Our offerings",
+  "valuesDescription": "Our values",
+  "noResultsFound": "No results found",
+  "companyOverviewTitle": "Company Overview",
+  "companyOverviewDescription": "BEDEOUI ELEC TRANSFORMERS, founded in 1989, is a company specializing in:",
+  "specializedServices": "Specialized Services:",
+  "servicesList": [
+    "Destruction of transformers containing PCBs",
+    "Rate modifications",
+    "Installation of capacitor banks to reduce penalties related to reactive energy"
+  ],
+  "otherActivities": "Other Activities:",
+  "otherActivitiesList": [
+    "Design and manufacture of high-quality electrical cabinets",
+    "Providing assistance, optimal operation, and on-site maintenance services"
+  ],
+  "missionTitle": "Our Mission",
+  "missionDescription": "We are committed to providing electrical solutions that combine reliability, innovation, and adaptation to the specific requirements of industrial and commercial sectors. With our expertise, we design, install, and maintain high-performance electrical infrastructures, ensuring the safety, efficiency, and durability of our clients' installations. We place a strong emphasis on supporting our partners by offering tailored solutions that comply with the most rigorous quality and safety standards. Thanks to our know-how and the integration of the latest technologies, we optimize energy management and ensure a stable, efficient, and sustainable electrical supply.",
+  "feature": "Feature",
+  "description": "Description",
+  "reliability": "Reliability",
+  "reliabilityDescription": "We offer solutions that are dependable and ensure the long-term operation of systems.",
+  "security": "Security",
+  "securityDescription": "We prioritize the safety of our installations, ensuring that they meet the highest security standards.",
+  "customization": "Customization",
+  "customizationDescription": "We offer solutions that are personalized to the specific needs of each client.",
+  "offeringsTitle": "What We Offer",
+  "electricPanels": "Electrical Panels",
+  "electricPanelsDescription": "Custom design for various industrial sectors, including assembly, wiring, and installation.",
+  "maintenanceServices": "Maintenance Services",
+  "maintenanceServicesDescription": "Preventive and corrective maintenance to ensure optimal performance of electrical equipment.",
+  "industrialElectricalInstallations": "Industrial Electrical Installations",
+  "industrialElectricalInstallationsDescription": "Complete and customized installations for industrial needs.",
+  "industrialLighting": "Industrial Lighting",
+  "industrialLightingDescription": "Supply and installation of lighting solutions to improve safety and efficiency in workspaces.",
+  "valuesTitle": "Our Values",
+  "quality": "Quality",
+  "qualityDescription": "Commitment to providing products and services that meet safety standards.",
+  "innovation": "Innovation",
+  "innovationDescription": "Investment in new technologies to stay at the forefront of the industry.",
+  "customerSatisfaction": "Customer Satisfaction",
+  "customerSatisfactionDescription": "Prioritizing customer satisfaction with personalized and responsive service.",
+  "learnMore": "Learn More",
+  "about": {
+    "title": "About us",
+    "description": "Our company specializes in providing quality services and products to meet your needs in the field of electricity. We offer innovative and personalized solutions to ensure the efficiency and safety of electrical installations.",
+    "history": {
+      "title": "Our History",
+      "description": "Founded in 1989, our company has evolved while remaining true to its values of quality, innovation, and customer satisfaction. Thanks to a competent team and the use of the latest technologies, we continue to provide reliable solutions to our clients."
+    },
+    "clients": {
+      "title": "Our Clients"
+    },
+    "suppliers": {
+      "title": "Our Suppliers"
+    },
+    "horaire": {
+      "title": "Working Hours",
+      "industry": "Industry",
+      "society": "Society",
+      "mondayToFridayIndustry": "Monday to Friday",
+      "mondayToFridaySociety": "Monday to Friday",
+      "industryHours": "7:30 AM to 5:00 PM",
+      "societyHours": "8:00 AM to 5:00 PM",
+      "lunchPauseIn": "Lunch break from 1:00 PM to 2:00 PM",
+      "lunchPauseSoc": "Lunch break from 12:00 PM to 1:00 PM",
+      "saturdayIndustry": "Saturday",
+      "saturdaySociety": "Saturday",
+      "saturdayIndustryDescription": "Industry",
+      "saturdaySocietyDescription": "Society",
+      "saturdayIndustryHours": "7:30 AM to 3:00 PM",
+      "saturdaySocietyHours": "8:00 AM to 1:00 PM",
+      "timeRemaining": "Time remaining",
+      "hoursLeft": "hours left",
+      "minutesLeft": "minutes left",
+      "closedToday": "Closed Today",
+      "time": "Time",
+      "closed": "Closed",
+      "open": "Business is Open",
+      "statusBussniss": "Bussniss Statuts",
+      "lunchTimeSociety": "Lunch Time Society",
+      "lunchTimeIndus": "Lunch Time Industry",
+      "currentTime": "Current Time",
+      "currentDate": "Current Date",
+      "liveTimeDate": "Time and Date",
+      "RamadanTime": "Ramadan Time",
+      "ComingSoon": "Coming Soon",
+      "Home - Bedoui Elec": "Home - Bedoui Elec",
+      "Mission - Bedoui Elec": "Mission - Bedoui Elec",
+      "Offerings - Bedoui Elec": "Offerings - Bedoui Elec",
+      "Values - Bedoui Elec": "Values - Bedoui Elec",
+      "Contact - Bedoui Elec": "Contact - Bedoui Elec",
+      "Our Works - Bedoui Elec": "Our Works - Bedoui Elec",
+      "About - Bedoui Elec": "About - Bedoui Elec",
+      "Our Clients - Bedoui Elec": "Our Clients - Bedoui Elec",
+      "Our Suppliers - Bedoui Elec": "Our Suppliers - Bedoui Elec",
+      "daysToRamadan": "Days to Ramadan",
+      "openIndustry": "Open Industry",
+      "openSociety": "Open Society"
+    }
+  },
+  "navigation": {
+    "home": "Home",
+    "mission": "Mission",
+    "offerings": "Offerings",
+    "values": "Values",
+    "contact": "Contact",
+    "ourWorks": "Our Works",
+    "about": "About"
+  },
+  "works": {
+    "title": "Our Works",
+    "description": "Explore the products, services, and references that position Bedoui Elec as a leader in the electrical sector in Tunisia.",
+    "productsAndServices": {
+      "title": "Products and Services",
+      "learnMore": "Learn More"
+    },
+    "EquipementsAndControle": {
+      "title": "Equipment and Control",
+      "learnMore": "En savoir plus"
+    },
+    "references": {
+      "title": "References"
+    },
+    "showAll": "Show All",
+    "showLess": "Show Less"
+  },
+  "contact": {
+    "title": "Contact us",
+    "description": "We are here to answer all your questions. Feel free to contact us for any information or quote requests. Your satisfaction is our priority.",
+    "commercial": {
+      "title": "Commercial Service",
+      "description": "Contact our sales team for any inquiries regarding our products and services."
+    },
+    "technical": {
+      "title": "Technical Service",
+      "description": "Need technical assistance? Our team is here to help you."
+    },
+    "time": "Work Time",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "errors": {
+        "required": "This field is required",
+        "invalidEmail": "Invalid email address"
+      }
+    },
+    "modal": {
+      "commercial": "Commercial Contact",
+      "technical": "Technical Contact"
+    },
+    "location": {
+      "title": "Our Location",
+      "address": "Rue Ommar el Mokhtar, Tabulbah 5080",
+      "phone": "+216 29 49 37 80",
+      "phone1": "+216 29 79 37 02",
+      "phone2": "+216 29 79 31 96",
+      "email": "mohamed@bedouielec.com",
+      "email1": "etude@bedouielec.com"
+    }
+  },
+  "posteTransformateur": "Transformer Station",
+  "posteTransformateurDescription": {
+    "changeKit": "Changing MT-BT joint kit and contours",
+    "transformerTest": "Transformer testing",
+    "regeneration": "Regeneration",
+    "oilAnalysis": "Oil analysis",
+    "drying": "Drying",
+    "generalMaintenance": "General transformer station maintenance"
+  },
+  "batterieCondensateur": "Capacitor Bank",
+  "batterieCondensateurDescription": "Improves power factor by compensating for reactive energy, optimizing the performance of electrical installations and reducing energy losses.",
+  "companyName": "BEDEOUI ELEC TRANSFORMATEURS",
+  "companyDescription": "Founded in 1989, BEDEOUI ELEC TRANSFORMATEURS is a company recognized for its expertise in industrial electricity. Thanks to our know-how and commitment to innovation, we support our clients in optimizing their electrical installations, ensuring performance, safety, and compliance with current standards.",
+  "electricalPanels": {
+    "title": "Design and manufacturing of electrical panels",
+    "description": "We design and manufacture custom electrical panels tailored to the specific needs of our clients, ensuring high-quality, robust, and regulation-compliant equipment."
+  },
+  "assistanceMaintenance": {
+    "title": "Assistance and maintenance",
+    "description": "Our team of experts provides comprehensive technical support, optimal operation, and preventive and corrective maintenance, ensuring the proper functioning and longevity of electrical installations."
+  },
+  "pcbTransformers": {
+    "title": "Destruction of transformers containing PCBs",
+    "description": "We offer a specialized service for the treatment and disposal of PCB-contaminated transformers, adhering to strict environmental standards."
+  },
+  "tariffModifications": {
+    "title": "Tariff modifications",
+    "description": "We assist our clients in optimizing their electricity consumption by adjusting their subscriptions and making necessary tariff modifications to reduce energy costs."
+  },
+  "capacitorBanks": {
+    "title": "Installation of capacitor banks",
+    "description": "We install capacitor banks to improve power factor and limit penalties related to reactive energy consumption, enabling cost reduction and better energy efficiency."
+  },
+  "equipements": [
+    {
+      "title": "Power and Network Quality Analyzer",
+      "description": "Measure and analyze various electrical parameters of energy distribution systems. It plays a key role in monitoring and ensuring the effectiveness, stability, and safety of electrical networks."
+    },
+    {
+      "title": "Voltage Tester",
+      "description": "Test the voltages in electrical circuits. It is an essential safety instrument for electricians and maintenance technicians to ensure there is no electrical current in installations before starting work."
+    },
+    {
+      "title": "Transformer Oil Regeneration Unit",
+      "description": "A device used to treat and purify the insulating oil of electrical transformers."
+    }
+  ],
+  "Home - Bedoui Elec": "Home - Bedoui Elec",
+  "Welcome to Bedoui Elec, your trusted electrical services provider.": "Welcome to Bedoui Elec, your trusted electrical services provider.",
+  "About Us - Bedoui Elec": "About Us - Bedoui Elec",
+  "Learn about Bedoui Elec’s mission and expertise in electrical services.": "Learn about Bedoui Elec’s mission and expertise in electrical services.",
+  "Works - Bedoui Elec": "Works - Bedoui Elec",
+  "Explore our portfolio of electrical projects at Bedoui Elec.": "Explore our portfolio of electrical projects at Bedoui Elec.",
+  "Contact Us - Bedoui Elec": "Contact Us - Bedoui Elec",
+  "Get in touch with Bedoui Elec for your electrical needs.": "Get in touch with Bedoui Elec for your electrical needs.",
+  "404 Not Found - Bedoui Elec": "404 Not Found - Bedoui Elec",
+  "Page not found on Bedoui Elec.": "Page not found on Bedoui Elec.",
+  "All rights reserved.": "All rights reserved."
+}
