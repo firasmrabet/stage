@@ -58,17 +58,24 @@ export const generateHtmlContent = async (
 
 // Generic send function that uses SMTP_USER as the authenticated from address
 export const sendEmail = async (fromAddress: string, toAddress: string, subject: string, html: string, replyTo?: string) => {
-  try {
-    await transporter.sendMail({
-      from: fromAddress,
-      to: toAddress,
-      subject,
-      html,
-      replyTo: replyTo || undefined,
-    });
-    return { success: true };
-  } catch (error: any) {
-    return { success: false, error: error.message };
+  // Simple retry: try twice before failing
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      await transporter.sendMail({
+        from: fromAddress,
+        to: toAddress,
+        subject,
+        html,
+        replyTo: replyTo || undefined,
+      });
+      if (attempt > 1) console.log(`sendEmail succeeded on attempt ${attempt}`);
+      return { success: true };
+    } catch (error: any) {
+      console.error(`sendEmail attempt ${attempt} failed:`, error && error.message ? error.message : error);
+      if (attempt === 2) return { success: false, error: error.message };
+      // small backoff
+      await new Promise((r) => setTimeout(r, 500));
+    }
   }
 };
 
@@ -93,16 +100,16 @@ export const handleEmailRequest = async (req: any, res: any) => {
   try {
     // 1) Send to company: from is smtpUser, replyTo is the client's email so staff can reply directly
     const companyHtml = await generateHtmlContent('companyEmailTemplate.ejs', decryptedName, decryptedMessage, sender);
-    const companyResult = await sendEmail(smtpUser, companyReceipt, companySubject, companyHtml, sender);
+  const companyResult = await sendEmail(smtpUser, companyReceipt, companySubject, companyHtml, sender);
 
     // 2) Send acknowledgement to client: from is smtpUser, to is the sender
     const clientHtml = await generateHtmlContent('emailTemplate.ejs', decryptedName, decryptedMessage, sender);
-    const clientResult = await sendEmail(smtpUser, sender, clientSubject, clientHtml);
+  const clientResult = await sendEmail(smtpUser, sender, clientSubject, clientHtml);
 
-    if (companyResult.success && clientResult.success) {
+    if (companyResult && companyResult.success && clientResult && clientResult.success) {
       res.status(200).json({ message: "Email sent successfully" });
     } else {
-      const details = { companyError: companyResult.error, clientError: clientResult.error };
+      const details = { companyError: companyResult ? companyResult.error : 'no result', clientError: clientResult ? clientResult.error : 'no result' };
       res.status(500).json({ error: "One or more emails failed to send.", details });
     }
   } catch (error: any) {

@@ -9,21 +9,22 @@
   // Environment setup
   const isProduction = process.env.NODE_ENV === 'production';
   app.options('*', cors());
-  // For local development only: restrict CORS to localhost origins.
-  // Do NOT use the production domain here so testing is done against local host.
+  // CORS: allow local dev origins by default and any origin listed in ALLOWED_ORIGINS.
+  // We remove the hard-coded production-only domain so development requests aren't blocked.
   app.use(
     cors({
-      // Allow any localhost or 127.0.0.1 origin in development (any port).
       origin: (origin, callback) => {
-        if (!origin) return callback(null, true); // allow tools like curl or non-browser requests
-        if (isProduction) {
-          // In production you should lock this down to your real domain(s).
-          const allowed = ['https://your-production-domain.example'];
-          return callback(null, allowed.includes(origin));
-        }
-        // development: allow localhost and 127.0.0.1 on any port
+        // Allow non-browser requests like curl (no origin)
+        if (!origin) return callback(null, true);
+
+        // Allow origins explicitly listed in environment variable ALLOWED_ORIGINS (comma separated)
+        const allowedEnv = process.env.ALLOWED_ORIGINS ? process.env.ALLOWED_ORIGINS.split(',').map(s => s.trim()) : [];
+        if (allowedEnv.length && allowedEnv.includes(origin)) return callback(null, true);
+
+        // Allow localhost and 127.0.0.1 on any port for development
         const allowedLocal = /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/;
         if (allowedLocal.test(origin)) return callback(null, true);
+
         // otherwise reject
         return callback(new Error('Not allowed by CORS'), false);
       },
@@ -39,6 +40,11 @@
   // Secure root route
   app.get('/', (req: Request, res: Response) => {
     res.status(403).json({ message: 'Forbidden: Access to root is restricted' });
+  });
+
+  // Health endpoint for readiness checks
+  app.get('/health', (req: Request, res: Response) => {
+    res.status(200).json({ status: 'ok' });
   });
 
   // Routes

@@ -4,9 +4,9 @@
   "description": "Backend for Bedoui Elec project using Express and TypeScript",
   "main": "dist/app.js",
   "scripts": {
-    "build": "tsc && copyfiles -u 1 \"src/Templates/**/*\" dist/",
-    "start": "cross-env NODE_ENV=production node dist/app.js",
-    "dev": "cross-env NODE_ENV=development ts-node-dev src/app.ts"
+  "build": "tsc && copyfiles -u 1 \"src/Templates/**/*\" dist/",
+  "start": "cross-env NODE_ENV=production node dist/app.js",
+  "dev": "npx kill-port 5000 --silent || true && cross-env NODE_ENV=development ts-node-dev src/app.ts"
   },
   "author": "",
   "license": "ISC",
@@ -30,6 +30,7 @@
     "@types/nodemailer": "^6.4.17",
     "copyfiles": "^2.4.1",
     "cross-env": "^7.0.3",
+    "kill-port": "^1.6.0",
     "nodemon": "^3.1.9",
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0",
